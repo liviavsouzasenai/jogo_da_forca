@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Jogo da Forca</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Jogo da Forca</h1>
+
+    <div id="forca">
+        <div class="poste"></div>
+        <div class="topo"></div>
+        <div class="corda"></div>
+
+        <div id="cabeca" class="boneco"></div>
+        <div id="corpo" class="boneco"></div>
+        <div id="bracoEsq" class="boneco"></div>
+        <div id="bracoDir" class="boneco"></div>
+        <div id="pernaEsq" class="boneco"></div>
+        <div id="pernaDir" class="boneco"></div>
+    </div>
+
+    <p>Palavra: <strong id="palavra"></strong></p>
+    <p>Vidas: <span id="tentativas">6</span></p>
+    <p>Letras erradas: <span id="descartados"></span></p>
+
+    <input
+        type="text"
+        id="campo-digito"
+        maxlength="1"
+        placeholder="Digite uma letra:"
+    >
+
+    <button id="btn-testar">Testar</button>
+    <button id="btn-reiniciar">Reiniciar</button>
+
+    <div id="status"></div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
